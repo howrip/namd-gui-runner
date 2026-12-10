@@ -1,0 +1,11 @@
+NAMD_3.0.3_Linux-x86_64-multicore/
+nanotubes-files/
+build/
+dist/
+dist_win/
+*.tar.gz
+*.zip
+*.exe
+*.py00
+__pycache__/
+*.pyc
